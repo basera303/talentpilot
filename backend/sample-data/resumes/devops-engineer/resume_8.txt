@@ -1,0 +1,12 @@
+Chen Pillai
+chen.pillaidevops-engineer_7@example.com
++91 71388 25338
+github.com/chenpillai
+linkedin.com/in/chen-pillai
+Experience: 2 years of experience as a Software Engineer
+Skills: terraform, docker, html
+Projects:
+Project: Social Media Analyzer — Containerized a microservices application using Docker and deployed it with terraform.
+Project: Real-time Chat App — Containerized a microservices application using Docker and deployed it with terraform.
+Project: Fitness Tracking App — Containerized a microservices application using Docker and deployed it with terraform.
+Education: M.Tech in Computer Science, University of Toronto

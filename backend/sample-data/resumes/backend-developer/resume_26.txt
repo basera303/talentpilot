@@ -1,0 +1,10 @@
+Anika Kim
+anika.kimbackend-developer_25@example.com
++91 80673 70304
+github.com/anikakim
+linkedin.com/in/anika-kim
+Experience: 3 years of experience as a Software Engineer
+Skills: node.js, redis, graphql, css
+Projects:
+Project: Real-time Chat App — Developed a REST API backend using Node.js and redis, handling authentication with JWT.
+Education: B.Sc in Computer Science, IIT Bombay

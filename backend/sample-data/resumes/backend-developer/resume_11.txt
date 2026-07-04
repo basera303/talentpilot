@@ -1,0 +1,12 @@
+Vihaan Rao
+vihaan.raobackend-developer_10@example.com
++91 76875 86430
+github.com/vihaanrao
+linkedin.com/in/vihaan-rao
+Experience: 4 years of experience as a Software Engineer
+Skills: node.js, redis, sql
+Projects:
+Project: Real-time Chat App — Developed a REST API backend using Node.js and redis, handling authentication with JWT.
+Project: Netflix Clone — Developed a REST API backend using Node.js and redis, handling authentication with JWT.
+Project: Netflix Clone — Developed a REST API backend using Node.js and redis, handling authentication with JWT.
+Education: MCA, Anna University

@@ -1,0 +1,72 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: dark;
+}
+
+html, body {
+  background-color: #0A0E17;
+  color: #EDEFF3;
+}
+
+body {
+  font-family: ui-sans-serif, system-ui, -apple-system, sans-serif;
+}
+
+::selection {
+  background: #F5A623;
+  color: #0A0E17;
+}
+
+.font-display {
+  letter-spacing: -0.02em;
+}
+
+.card {
+  background-color: #121826;
+  border: 1px solid #2A3345;
+  border-radius: 10px;
+}
+
+.input {
+  background-color: #0A0E17;
+  border: 1px solid #2A3345;
+  border-radius: 6px;
+  padding: 0.6rem 0.8rem;
+  color: #EDEFF3;
+  width: 100%;
+  outline: none;
+  transition: border-color 0.15s ease;
+}
+.input:focus {
+  border-color: #F5A623;
+}
+
+.btn-primary {
+  background-color: #F5A623;
+  color: #0A0E17;
+  font-weight: 600;
+  border-radius: 6px;
+  padding: 0.6rem 1.1rem;
+  transition: opacity 0.15s ease;
+}
+.btn-primary:hover { opacity: 0.88; }
+.btn-primary:disabled { opacity: 0.5; cursor: not-allowed; }
+
+.btn-ghost {
+  background-color: transparent;
+  border: 1px solid #2A3345;
+  color: #EDEFF3;
+  border-radius: 6px;
+  padding: 0.6rem 1.1rem;
+  transition: border-color 0.15s ease;
+}
+.btn-ghost:hover { border-color: #F5A623; }
+
+.mono-tag {
+  font-family: ui-monospace, "SFMono-Regular", Menlo, monospace;
+  font-size: 0.72rem;
+  letter-spacing: 0.02em;
+}

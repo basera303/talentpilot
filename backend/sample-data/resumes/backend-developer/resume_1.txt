@@ -1,0 +1,10 @@
+Chen Kapoor
+chen.kapoorbackend-developer_0@example.com
++91 97827 79732
+github.com/chenkapoor
+linkedin.com/in/chen-kapoor
+Experience: 3 years of experience as a Software Engineer
+Skills: express, redis, docker, sql, git
+Projects:
+Project: Task Management App — Containerized a microservices application using Docker and deployed it with express.
+Education: B.Sc in Computer Science, Anna University

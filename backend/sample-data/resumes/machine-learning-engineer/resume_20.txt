@@ -1,0 +1,9 @@
+Pooja Hussain
+pooja.hussainmachine-learning-engineer_19@example.com
++91 86197 66558
+linkedin.com/in/pooja-hussain
+Experience: 1 years of experience as a Software Engineer
+Skills: machine learning, python, sql, redis
+Projects:
+Project: Expense Tracker — Trained a machine learning model using python to predict outcomes from structured data.
+Education: M.Tech in Computer Science, VIT Vellore

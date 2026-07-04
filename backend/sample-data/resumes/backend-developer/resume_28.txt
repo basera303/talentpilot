@@ -1,0 +1,10 @@
+Jun Nair
+jun.nairbackend-developer_27@example.com
++91 82753 34378
+github.com/junnair
+linkedin.com/in/jun-nair
+Experience: 4 years of experience as a Software Engineer
+Skills: redis, express, node.js
+Projects:
+Project: Fitness Tracking App — Developed a REST API backend using Node.js and redis, handling authentication with JWT.
+Education: B.Tech in Computer Science, IIT Delhi

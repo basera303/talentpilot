@@ -1,0 +1,12 @@
+Jun Wang
+jun.wangmachine-learning-engineer_24@example.com
++91 99032 45074
+github.com/junwang
+linkedin.com/in/jun-wang
+Experience: 8 years of experience as a Software Engineer
+Skills: tensorflow, machine learning, python, sql, graphql
+Projects:
+Project: Recipe Finder — Trained a machine learning model using tensorflow to predict outcomes from structured data.
+Project: Inventory Management System — Trained a machine learning model using tensorflow to predict outcomes from structured data.
+Project: Video Streaming Service — Trained a machine learning model using tensorflow to predict outcomes from structured data.
+Education: M.Tech in Computer Science, University of Toronto

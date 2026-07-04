@@ -1,0 +1,9 @@
+Rohan Ahmed
+rohan.ahmedmachine-learning-engineer_8@example.com
++91 90984 15430
+linkedin.com/in/rohan-ahmed
+Experience: 2 years of experience as a Software Engineer
+Skills: tensorflow, redis, css
+Projects:
+Project: Netflix Clone — Developed a REST API backend using Node.js and tensorflow, handling authentication with JWT.
+Education: M.Tech in Computer Science, NIT Trichy

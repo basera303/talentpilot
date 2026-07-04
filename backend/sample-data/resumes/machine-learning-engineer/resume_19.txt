@@ -1,0 +1,10 @@
+Amit Hussain
+amit.hussainmachine-learning-engineer_18@example.com
++91 76439 72317
+linkedin.com/in/amit-hussain
+Experience: 3 years of experience as a Software Engineer
+Skills: tensorflow, git
+Projects:
+Project: Blogging Platform — Developed a REST API backend using Node.js and tensorflow, handling authentication with JWT.
+Project: Real-time Chat App — Developed a REST API backend using Node.js and tensorflow, handling authentication with JWT.
+Education: MCA, IIT Delhi

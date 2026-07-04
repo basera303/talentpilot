@@ -1,0 +1,9 @@
+Priya Menon
+priya.menonfrontend-developer_31@example.com
++91 82716 38622
+linkedin.com/in/priya-menon
+Experience: 1 years of experience as a Software Engineer
+Skills: node.js, tailwind, javascript, git
+Projects:
+Project: Netflix Clone — Developed a REST API backend using Node.js and tailwind, handling authentication with JWT.
+Education: B.Sc in Computer Science, Stanford University

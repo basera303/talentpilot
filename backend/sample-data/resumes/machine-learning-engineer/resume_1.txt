@@ -1,0 +1,10 @@
+Saanvi Mehta
+saanvi.mehtamachine-learning-engineer_0@example.com
++91 70911 52170
+github.com/saanvimehta
+linkedin.com/in/saanvi-mehta
+Experience: 3 years of experience as a Software Engineer
+Skills: python, tensorflow, machine learning, graphql, git
+Projects:
+Project: Real-time Chat App — Built a data pipeline in Python using tensorflow to process and analyze large datasets.
+Education: B.Tech in Computer Science, IIT Bombay

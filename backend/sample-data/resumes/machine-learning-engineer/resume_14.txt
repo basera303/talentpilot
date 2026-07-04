@@ -1,0 +1,11 @@
+Aditya Bose
+aditya.bosemachine-learning-engineer_13@example.com
++91 77581 36522
+github.com/adityabose
+linkedin.com/in/aditya-bose
+Experience: 0 years of experience as a Software Engineer
+Skills: sql, html, graphql
+Projects:
+Project: Inventory Management System — Developed a REST API backend using Node.js and sql, handling authentication with JWT.
+Project: Fitness Tracking App — Developed a REST API backend using Node.js and sql, handling authentication with JWT.
+Education: MCA, University of Toronto

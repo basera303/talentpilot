@@ -1,0 +1,10 @@
+Fatima Mehta
+fatima.mehtabackend-developer_1@example.com
++91 78586 96089
+github.com/fatimamehta
+linkedin.com/in/fatima-mehta
+Experience: 2 years of experience as a Software Engineer
+Skills: redis, node.js
+Projects:
+Project: Inventory Management System — Developed a REST API backend using Node.js and redis, handling authentication with JWT.
+Education: B.Tech in Computer Science, Stanford University

@@ -1,0 +1,11 @@
+Amit Williams
+amit.williamsbackend-developer_16@example.com
++91 90066 10387
+github.com/amitwilliams
+linkedin.com/in/amit-williams
+Experience: 2 years of experience as a Software Engineer
+Skills: node.js, express
+Projects:
+Project: Task Management App — Developed a REST API backend using Node.js and express, handling authentication with JWT.
+Project: Netflix Clone — Developed a REST API backend using Node.js and express, handling authentication with JWT.
+Education: M.Tech in Computer Science, Delhi University

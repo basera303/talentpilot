@@ -1,0 +1,10 @@
+Ethan Kapoor
+ethan.kapoorbackend-developer_18@example.com
++91 82694 26179
+linkedin.com/in/ethan-kapoor
+Experience: 0 years of experience as a Software Engineer
+Skills: node.js, css, sql
+Projects:
+Project: Fitness Tracking App — Developed a REST API backend using Node.js and css, handling authentication with JWT.
+Project: Portfolio Website Builder — Developed a REST API backend using Node.js and css, handling authentication with JWT.
+Education: M.Tech in Computer Science, IIT Madras

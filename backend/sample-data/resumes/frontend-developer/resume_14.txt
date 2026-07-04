@@ -1,0 +1,12 @@
+Layla Lee
+layla.leefrontend-developer_13@example.com
++91 71861 83418
+github.com/laylalee
+linkedin.com/in/layla-lee
+Experience: 4 years of experience as a Software Engineer
+Skills: node.js, javascript, tailwind, graphql, redis
+Projects:
+Project: Portfolio Website Builder — Developed a REST API backend using Node.js and javascript, handling authentication with JWT.
+Project: Fitness Tracking App — Developed a REST API backend using Node.js and javascript, handling authentication with JWT.
+Project: Portfolio Website Builder — Developed a REST API backend using Node.js and javascript, handling authentication with JWT.
+Education: M.Tech in Computer Science, IIT Madras

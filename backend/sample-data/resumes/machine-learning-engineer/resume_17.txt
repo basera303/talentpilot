@@ -1,0 +1,10 @@
+Vihaan Smith
+vihaan.smithmachine-learning-engineer_16@example.com
++91 80137 31227
+github.com/vihaansmith
+linkedin.com/in/vihaan-smith
+Experience: 1 years of experience as a Software Engineer
+Skills: machine learning, redis
+Projects:
+Project: Social Media Analyzer — Trained a machine learning model using redis to predict outcomes from structured data.
+Education: B.Tech in Computer Science, IIT Delhi

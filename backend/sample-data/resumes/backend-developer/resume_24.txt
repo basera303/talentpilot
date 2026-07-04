@@ -1,0 +1,12 @@
+Neha Bose
+neha.bosebackend-developer_23@example.com
++91 92759 76798
+github.com/nehabose
+linkedin.com/in/neha-bose
+Experience: 1 years of experience as a Software Engineer
+Skills: mongodb, docker, html, git
+Projects:
+Project: Inventory Management System — Containerized a microservices application using Docker and deployed it with mongodb.
+Project: Weather Analytics Tool — Containerized a microservices application using Docker and deployed it with mongodb.
+Project: Video Streaming Service — Containerized a microservices application using Docker and deployed it with mongodb.
+Education: B.Tech in Computer Science, IIT Delhi

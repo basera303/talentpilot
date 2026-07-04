@@ -1,0 +1,9 @@
+Nikhil Kumar
+nikhil.kumarbackend-developer_19@example.com
++91 73604 22643
+github.com/nikhilkumar
+Experience: 3 years of experience as a Software Engineer
+Skills: docker, mongodb, node.js, redis, css
+Projects:
+Project: Video Streaming Service — Containerized a microservices application using Docker and deployed it with mongodb.
+Education: M.Tech in Computer Science, IIT Delhi

@@ -1,0 +1,10 @@
+Krishna Gupta
+krishna.guptafrontend-developer_1@example.com
++91 75372 17134
+github.com/krishnagupta
+linkedin.com/in/krishna-gupta
+Experience: 3 years of experience as a Software Engineer
+Skills: tailwind, react, git
+Projects:
+Project: Fitness Tracking App — Built a responsive web application using React, tailwind and git with a component-driven architecture.
+Education: B.Tech in Computer Science, Stanford University

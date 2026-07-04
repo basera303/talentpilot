@@ -1,0 +1,12 @@
+Kavya Rao
+kavya.raomachine-learning-engineer_21@example.com
++91 74157 18331
+github.com/kavyarao
+linkedin.com/in/kavya-rao
+Experience: 0 years of experience as a Software Engineer
+Skills: tensorflow, redis
+Projects:
+Project: Job Board Platform — Developed a REST API backend using Node.js and tensorflow, handling authentication with JWT.
+Project: Task Management App — Developed a REST API backend using Node.js and tensorflow, handling authentication with JWT.
+Project: Video Streaming Service — Developed a REST API backend using Node.js and tensorflow, handling authentication with JWT.
+Education: B.Sc in Computer Science, IIT Madras

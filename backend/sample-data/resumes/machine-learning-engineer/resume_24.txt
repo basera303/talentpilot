@@ -1,0 +1,9 @@
+Ishaan Al-Farsi
+ishaan.al-farsimachine-learning-engineer_23@example.com
++91 84598 82955
+github.com/ishaanal-farsi
+Experience: 7 years of experience as a Software Engineer
+Skills: machine learning, python, sql, tensorflow, redis, graphql
+Projects:
+Project: Weather Analytics Tool — Trained a machine learning model using python to predict outcomes from structured data.
+Education: B.Tech in Computer Science, IIT Delhi

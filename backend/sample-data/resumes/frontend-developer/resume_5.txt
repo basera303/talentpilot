@@ -1,0 +1,12 @@
+Riya Sharma
+riya.sharmafrontend-developer_4@example.com
++91 95178 95444
+github.com/riyasharma
+linkedin.com/in/riya-sharma
+Experience: 1 years of experience as a Software Engineer
+Skills: react, javascript, tailwind, redis
+Projects:
+Project: Weather Analytics Tool — Built a responsive web application using React, javascript and tailwind with a component-driven architecture.
+Project: Task Management App — Built a responsive web application using React, javascript and tailwind with a component-driven architecture.
+Project: Job Board Platform — Built a responsive web application using React, javascript and tailwind with a component-driven architecture.
+Education: B.Sc in Computer Science, VIT Vellore

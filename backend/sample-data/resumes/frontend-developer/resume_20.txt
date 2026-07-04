@@ -1,0 +1,12 @@
+Aarav Joshi
+aarav.joshifrontend-developer_19@example.com
++91 98464 83718
+github.com/aaravjoshi
+linkedin.com/in/aarav-joshi
+Experience: 2 years of experience as a Software Engineer
+Skills: tailwind, git, sql
+Projects:
+Project: Inventory Management System — Developed a REST API backend using Node.js and tailwind, handling authentication with JWT.
+Project: Task Management App — Developed a REST API backend using Node.js and tailwind, handling authentication with JWT.
+Project: E-commerce Dashboard — Developed a REST API backend using Node.js and tailwind, handling authentication with JWT.
+Education: B.Sc in Computer Science, IIT Delhi

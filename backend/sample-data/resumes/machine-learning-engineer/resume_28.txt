@@ -1,0 +1,11 @@
+Nikhil Iyer
+nikhil.iyermachine-learning-engineer_27@example.com
++91 97499 72788
+linkedin.com/in/nikhil-iyer
+Experience: 3 years of experience as a Software Engineer
+Skills: machine learning, tensorflow, sql
+Projects:
+Project: Real-time Chat App — Trained a machine learning model using tensorflow to predict outcomes from structured data.
+Project: Blogging Platform — Trained a machine learning model using tensorflow to predict outcomes from structured data.
+Project: Recipe Finder — Trained a machine learning model using tensorflow to predict outcomes from structured data.
+Education: MCA, NIT Trichy

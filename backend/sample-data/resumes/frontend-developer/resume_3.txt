@@ -1,0 +1,9 @@
+Nikhil Nair
+nikhil.nairfrontend-developer_2@example.com
++91 93567 32923
+github.com/nikhilnair
+Experience: 0 years of experience as a Software Engineer
+Skills: node.js, css
+Projects:
+Project: Expense Tracker — Developed a REST API backend using Node.js and css, handling authentication with JWT.
+Education: M.Tech in Computer Science, VIT Vellore

@@ -1,0 +1,10 @@
+Neha Al-Farsi
+neha.al-farsibackend-developer_5@example.com
++91 88206 37763
+github.com/nehaal-farsi
+linkedin.com/in/neha-al-farsi
+Experience: 1 years of experience as a Software Engineer
+Skills: docker, redis, css, sql
+Projects:
+Project: Fitness Tracking App — Containerized a microservices application using Docker and deployed it with redis.
+Education: M.Tech in Computer Science, National University of Singapore

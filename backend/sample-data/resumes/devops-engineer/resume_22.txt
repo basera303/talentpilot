@@ -1,0 +1,12 @@
+David Suzuki
+david.suzukidevops-engineer_21@example.com
++91 76658 89263
+github.com/davidsuzuki
+linkedin.com/in/david-suzuki
+Experience: 3 years of experience as a Software Engineer
+Skills: terraform, aws
+Projects:
+Project: Inventory Management System — Deployed a scalable cloud application on AWS using terraform and S3 for storage.
+Project: Recipe Finder — Deployed a scalable cloud application on AWS using terraform and S3 for storage.
+Project: Task Management App — Deployed a scalable cloud application on AWS using terraform and S3 for storage.
+Education: B.Sc in Computer Science, VIT Vellore

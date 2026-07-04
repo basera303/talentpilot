@@ -1,0 +1,10 @@
+Ava Suzuki
+ava.suzukidevops-engineer_16@example.com
++91 82430 11385
+github.com/avasuzuki
+Experience: 0 years of experience as a Software Engineer
+Skills: kubernetes, graphql
+Projects:
+Project: Job Board Platform — Developed a REST API backend using Node.js and kubernetes, handling authentication with JWT.
+Project: Task Management App — Developed a REST API backend using Node.js and kubernetes, handling authentication with JWT.
+Education: B.Tech in Computer Science, BITS Pilani

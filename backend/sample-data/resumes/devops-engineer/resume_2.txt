@@ -1,0 +1,10 @@
+Ananya Ibrahim
+ananya.ibrahimdevops-engineer_1@example.com
++91 97351 71017
+Experience: 2 years of experience as a Software Engineer
+Skills: docker, terraform, aws, ci/cd, git, redis
+Projects:
+Project: Netflix Clone — Containerized a microservices application using Docker and deployed it with terraform.
+Project: Recipe Finder — Containerized a microservices application using Docker and deployed it with terraform.
+Project: Fitness Tracking App — Containerized a microservices application using Docker and deployed it with terraform.
+Education: B.Tech in Computer Science, National University of Singapore

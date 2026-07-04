@@ -1,0 +1,10 @@
+Karan Kumar
+karan.kumarbackend-developer_7@example.com
++91 98656 69495
+github.com/karankumar
+linkedin.com/in/karan-kumar
+Experience: 4 years of experience as a Software Engineer
+Skills: node.js, redis, mongodb, graphql
+Projects:
+Project: Recipe Finder — Developed a REST API backend using Node.js and redis, handling authentication with JWT.
+Education: B.Tech in Computer Science, Anna University

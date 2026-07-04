@@ -1,0 +1,11 @@
+Wei Ahmed
+wei.ahmedmachine-learning-engineer_15@example.com
++91 73317 38147
+github.com/weiahmed
+linkedin.com/in/wei-ahmed
+Experience: 2 years of experience as a Software Engineer
+Skills: machine learning, python
+Projects:
+Project: E-commerce Dashboard — Trained a machine learning model using python to predict outcomes from structured data.
+Project: Weather Analytics Tool — Trained a machine learning model using python to predict outcomes from structured data.
+Education: MCA, BITS Pilani

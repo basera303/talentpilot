@@ -1,0 +1,11 @@
+Layla Hussain
+layla.hussaindevops-engineer_0@example.com
++91 81820 45390
+github.com/laylahussain
+linkedin.com/in/layla-hussain
+Experience: 0 years of experience as a Software Engineer
+Skills: ci/cd
+Projects:
+Project: E-commerce Dashboard — Developed a REST API backend using Node.js and ci/cd, handling authentication with JWT.
+Project: Portfolio Website Builder — Developed a REST API backend using Node.js and ci/cd, handling authentication with JWT.
+Education: M.Tech in Computer Science, IIT Bombay

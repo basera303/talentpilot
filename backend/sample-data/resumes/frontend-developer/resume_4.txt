@@ -1,0 +1,9 @@
+Daniel Joshi
+daniel.joshifrontend-developer_3@example.com
++91 73886 50416
+github.com/danieljoshi
+Experience: 3 years of experience as a Software Engineer
+Skills: javascript, react
+Projects:
+Project: Netflix Clone — Built a responsive web application using React, javascript and CSS with a component-driven architecture.
+Education: MCA, National University of Singapore

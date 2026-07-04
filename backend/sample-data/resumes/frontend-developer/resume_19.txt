@@ -1,0 +1,9 @@
+David Malhotra
+david.malhotrafrontend-developer_18@example.com
++91 76828 31890
+Experience: 1 years of experience as a Software Engineer
+Skills: javascript, tailwind
+Projects:
+Project: Social Media Analyzer — Developed a REST API backend using Node.js and javascript, handling authentication with JWT.
+Project: Blogging Platform — Developed a REST API backend using Node.js and javascript, handling authentication with JWT.
+Education: B.Tech in Computer Science, Stanford University

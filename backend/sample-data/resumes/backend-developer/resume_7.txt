@@ -1,0 +1,11 @@
+Layla Khan
+layla.khanbackend-developer_6@example.com
++91 93728 85443
+linkedin.com/in/layla-khan
+Experience: 3 years of experience as a Software Engineer
+Skills: node.js, mongodb, redis, css
+Projects:
+Project: Netflix Clone — Developed a REST API backend using Node.js and mongodb, handling authentication with JWT.
+Project: Weather Analytics Tool — Developed a REST API backend using Node.js and mongodb, handling authentication with JWT.
+Project: Real-time Chat App — Developed a REST API backend using Node.js and mongodb, handling authentication with JWT.
+Education: M.Tech in Computer Science, BITS Pilani

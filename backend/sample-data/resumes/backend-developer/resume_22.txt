@@ -1,0 +1,9 @@
+Diya Chen
+diya.chenbackend-developer_21@example.com
++91 77756 35382
+linkedin.com/in/diya-chen
+Experience: 4 years of experience as a Software Engineer
+Skills: express, mongodb, docker, node.js, sql, graphql
+Projects:
+Project: Fitness Tracking App — Containerized a microservices application using Docker and deployed it with express.
+Education: M.Tech in Computer Science, IIT Bombay

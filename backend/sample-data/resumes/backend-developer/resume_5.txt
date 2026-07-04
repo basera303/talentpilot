@@ -1,0 +1,11 @@
+Michael Kapoor
+michael.kapoorbackend-developer_4@example.com
++91 74122 29903
+github.com/michaelkapoor
+linkedin.com/in/michael-kapoor
+Experience: 4 years of experience as a Software Engineer
+Skills: docker, mongodb, node.js, redis, graphql
+Projects:
+Project: Social Media Analyzer — Containerized a microservices application using Docker and deployed it with mongodb.
+Project: Movie Recommendation Engine — Containerized a microservices application using Docker and deployed it with mongodb.
+Education: B.Tech in Computer Science, Anna University

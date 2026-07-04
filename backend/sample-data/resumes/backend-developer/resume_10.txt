@@ -1,0 +1,10 @@
+Arjun Chatterjee
+arjun.chatterjeebackend-developer_9@example.com
++91 86710 18040
+github.com/arjunchatterjee
+linkedin.com/in/arjun-chatterjee
+Experience: 2 years of experience as a Software Engineer
+Skills: express, node.js
+Projects:
+Project: Social Media Analyzer — Developed a REST API backend using Node.js and express, handling authentication with JWT.
+Education: B.E. in Information Technology, National University of Singapore

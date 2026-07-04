@@ -1,0 +1,9 @@
+James Lee
+james.leefrontend-developer_15@example.com
++91 72475 50504
+Experience: 1 years of experience as a Software Engineer
+Skills: tailwind
+Projects:
+Project: E-commerce Dashboard — Developed a REST API backend using Node.js and tailwind, handling authentication with JWT.
+Project: Social Media Analyzer — Developed a REST API backend using Node.js and tailwind, handling authentication with JWT.
+Education: MCA, NIT Trichy

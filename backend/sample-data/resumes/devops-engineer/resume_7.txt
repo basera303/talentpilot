@@ -1,0 +1,11 @@
+Ananya Malhotra
+ananya.malhotradevops-engineer_6@example.com
++91 92483 75233
+github.com/ananyamalhotra
+linkedin.com/in/ananya-malhotra
+Experience: 4 years of experience as a Software Engineer
+Skills: kubernetes, aws, git
+Projects:
+Project: Expense Tracker — Deployed a scalable cloud application on AWS using kubernetes and S3 for storage.
+Project: Netflix Clone — Deployed a scalable cloud application on AWS using kubernetes and S3 for storage.
+Education: B.Tech in Computer Science, Anna University

@@ -1,0 +1,10 @@
+Krishna Al-Farsi
+krishna.al-farsifrontend-developer_27@example.com
++91 79515 96563
+github.com/krishnaal-farsi
+linkedin.com/in/krishna-al-farsi
+Experience: 8 years of experience as a Software Engineer
+Skills: react, node.js, tailwind, javascript
+Projects:
+Project: Movie Recommendation Engine — Built a responsive web application using React, node.js and tailwind with a component-driven architecture.
+Education: MCA, IIT Delhi

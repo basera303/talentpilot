@@ -1,0 +1,10 @@
+Ali Nair
+ali.nairfrontend-developer_23@example.com
++91 91561 64910
+github.com/alinair
+linkedin.com/in/ali-nair
+Experience: 0 years of experience as a Software Engineer
+Skills: react, node.js, css, graphql
+Projects:
+Project: Recipe Finder — Built a responsive web application using React, node.js and css with a component-driven architecture.
+Education: MCA, BITS Pilani

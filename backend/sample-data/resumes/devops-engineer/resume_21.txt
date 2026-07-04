@@ -1,0 +1,12 @@
+Daniel Mehta
+daniel.mehtadevops-engineer_20@example.com
++91 74741 19588
+github.com/danielmehta
+linkedin.com/in/daniel-mehta
+Experience: 3 years of experience as a Software Engineer
+Skills: ci/cd, terraform
+Projects:
+Project: Video Streaming Service — Developed a REST API backend using Node.js and ci/cd, handling authentication with JWT.
+Project: Real-time Chat App — Developed a REST API backend using Node.js and ci/cd, handling authentication with JWT.
+Project: Expense Tracker — Developed a REST API backend using Node.js and ci/cd, handling authentication with JWT.
+Education: B.Tech in Computer Science, University of Toronto

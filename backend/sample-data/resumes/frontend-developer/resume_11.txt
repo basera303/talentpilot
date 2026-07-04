@@ -1,0 +1,10 @@
+Wei Reddy
+wei.reddyfrontend-developer_10@example.com
++91 75819 42717
+github.com/weireddy
+linkedin.com/in/wei-reddy
+Experience: 2 years of experience as a Software Engineer
+Skills: tailwind, javascript, react, node.js
+Projects:
+Project: Task Management App — Built a responsive web application using React, tailwind and javascript with a component-driven architecture.
+Education: B.Tech in Computer Science, UC Berkeley

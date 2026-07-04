@@ -1,0 +1,12 @@
+David Chatterjee
+david.chatterjeefrontend-developer_20@example.com
++91 78154 91524
+github.com/davidchatterjee
+linkedin.com/in/david-chatterjee
+Experience: 1 years of experience as a Software Engineer
+Skills: node.js, sql, html
+Projects:
+Project: Inventory Management System — Developed a REST API backend using Node.js and sql, handling authentication with JWT.
+Project: Inventory Management System — Developed a REST API backend using Node.js and sql, handling authentication with JWT.
+Project: Fitness Tracking App — Developed a REST API backend using Node.js and sql, handling authentication with JWT.
+Education: MCA, Stanford University

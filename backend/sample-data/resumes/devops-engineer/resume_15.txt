@@ -1,0 +1,12 @@
+Ethan Reddy
+ethan.reddydevops-engineer_14@example.com
++91 97197 89236
+github.com/ethanreddy
+linkedin.com/in/ethan-reddy
+Experience: 7 years of experience as a Software Engineer
+Skills: ci/cd, terraform, docker, aws, kubernetes, html
+Projects:
+Project: Recipe Finder — Containerized a microservices application using Docker and deployed it with ci/cd.
+Project: E-commerce Dashboard — Containerized a microservices application using Docker and deployed it with ci/cd.
+Project: Inventory Management System — Containerized a microservices application using Docker and deployed it with ci/cd.
+Education: B.Sc in Computer Science, BITS Pilani

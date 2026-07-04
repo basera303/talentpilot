@@ -1,0 +1,11 @@
+Ananya Wang
+ananya.wangdevops-engineer_15@example.com
++91 94608 58102
+github.com/ananyawang
+Experience: 3 years of experience as a Software Engineer
+Skills: ci/cd, kubernetes, terraform, aws, docker, sql, css
+Projects:
+Project: Netflix Clone — Deployed a scalable cloud application on AWS using ci/cd and S3 for storage.
+Project: Blogging Platform — Deployed a scalable cloud application on AWS using ci/cd and S3 for storage.
+Project: Expense Tracker — Deployed a scalable cloud application on AWS using ci/cd and S3 for storage.
+Education: B.E. in Information Technology, Stanford University

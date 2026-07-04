@@ -1,0 +1,8 @@
+Yuki Johnson
+yuki.johnsondevops-engineer_17@example.com
++91 73050 88649
+Experience: 2 years of experience as a Software Engineer
+Skills: aws, ci/cd, kubernetes, css, redis
+Projects:
+Project: E-commerce Dashboard — Deployed a scalable cloud application on AWS using ci/cd and S3 for storage.
+Education: MCA, Anna University

@@ -1,0 +1,10 @@
+Vivaan Kumar
+vivaan.kumarmachine-learning-engineer_4@example.com
++91 81067 92965
+linkedin.com/in/vivaan-kumar
+Experience: 1 years of experience as a Software Engineer
+Skills: tensorflow
+Projects:
+Project: Recipe Finder — Developed a REST API backend using Node.js and tensorflow, handling authentication with JWT.
+Project: Fitness Tracking App — Developed a REST API backend using Node.js and tensorflow, handling authentication with JWT.
+Education: B.Tech in Computer Science, NIT Trichy

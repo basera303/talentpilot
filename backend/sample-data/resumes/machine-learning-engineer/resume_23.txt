@@ -1,0 +1,11 @@
+Aadhya Khan
+aadhya.khanmachine-learning-engineer_22@example.com
++91 70677 98236
+github.com/aadhyakhan
+linkedin.com/in/aadhya-khan
+Experience: 3 years of experience as a Software Engineer
+Skills: sql, machine learning
+Projects:
+Project: Blogging Platform — Trained a machine learning model using sql to predict outcomes from structured data.
+Project: E-commerce Dashboard — Trained a machine learning model using sql to predict outcomes from structured data.
+Education: B.E. in Information Technology, IIT Madras

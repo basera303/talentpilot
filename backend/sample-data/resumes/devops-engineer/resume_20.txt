@@ -1,0 +1,10 @@
+Jun Ahmed
+jun.ahmeddevops-engineer_19@example.com
++91 85521 57886
+linkedin.com/in/jun-ahmed
+Experience: 3 years of experience as a Software Engineer
+Skills: docker, aws, ci/cd, redis
+Projects:
+Project: Weather Analytics Tool — Containerized a microservices application using Docker and deployed it with aws.
+Project: Netflix Clone — Containerized a microservices application using Docker and deployed it with aws.
+Education: M.Tech in Computer Science, IIT Delhi

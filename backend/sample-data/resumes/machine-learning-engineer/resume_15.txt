@@ -1,0 +1,10 @@
+Jun Iyer
+jun.iyermachine-learning-engineer_14@example.com
++91 92864 30832
+github.com/juniyer
+Experience: 6 years of experience as a Software Engineer
+Skills: sql, python, tensorflow, machine learning, git, css
+Projects:
+Project: Social Media Analyzer — Built a data pipeline in Python using sql to process and analyze large datasets.
+Project: Video Streaming Service — Built a data pipeline in Python using sql to process and analyze large datasets.
+Education: MCA, Delhi University

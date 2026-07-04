@@ -1,0 +1,11 @@
+Nikhil Tanaka
+nikhil.tanakafrontend-developer_21@example.com
++91 92835 31031
+github.com/nikhiltanaka
+linkedin.com/in/nikhil-tanaka
+Experience: 3 years of experience as a Software Engineer
+Skills: javascript, react, sql
+Projects:
+Project: Expense Tracker — Built a responsive web application using React, javascript and sql with a component-driven architecture.
+Project: Weather Analytics Tool — Built a responsive web application using React, javascript and sql with a component-driven architecture.
+Education: B.Sc in Computer Science, University of Toronto

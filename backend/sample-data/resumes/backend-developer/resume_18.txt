@@ -1,0 +1,12 @@
+Pooja Al-Farsi
+pooja.al-farsibackend-developer_17@example.com
++91 92467 75043
+github.com/poojaal-farsi
+linkedin.com/in/pooja-al-farsi
+Experience: 3 years of experience as a Software Engineer
+Skills: docker
+Projects:
+Project: Movie Recommendation Engine — Containerized a microservices application using Docker and deployed it with JavaScript.
+Project: Recipe Finder — Containerized a microservices application using Docker and deployed it with JavaScript.
+Project: Netflix Clone — Containerized a microservices application using Docker and deployed it with JavaScript.
+Education: M.Tech in Computer Science, IIT Bombay

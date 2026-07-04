@@ -1,0 +1,9 @@
+Rohan Mehta
+rohan.mehtamachine-learning-engineer_1@example.com
++91 94818 92982
+linkedin.com/in/rohan-mehta
+Experience: 1 years of experience as a Software Engineer
+Skills: python
+Projects:
+Project: Portfolio Website Builder — Built a data pipeline in Python using JavaScript to process and analyze large datasets.
+Education: B.Tech in Computer Science, IIT Bombay

@@ -1,0 +1,11 @@
+Amit Shah
+amit.shahfrontend-developer_26@example.com
++91 88384 20950
+github.com/amitshah
+linkedin.com/in/amit-shah
+Experience: 2 years of experience as a Software Engineer
+Skills: node.js, react, graphql, redis
+Projects:
+Project: Weather Analytics Tool — Developed a REST API backend using Node.js and react, handling authentication with JWT.
+Project: Job Board Platform — Developed a REST API backend using Node.js and react, handling authentication with JWT.
+Education: B.Sc in Computer Science, Delhi University

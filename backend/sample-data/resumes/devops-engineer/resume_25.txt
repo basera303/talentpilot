@@ -1,0 +1,12 @@
+Ali Nair
+ali.nairdevops-engineer_24@example.com
++91 75633 96599
+github.com/alinair
+linkedin.com/in/ali-nair
+Experience: 4 years of experience as a Software Engineer
+Skills: docker, aws, terraform
+Projects:
+Project: Portfolio Website Builder — Containerized a microservices application using Docker and deployed it with aws.
+Project: Fitness Tracking App — Containerized a microservices application using Docker and deployed it with aws.
+Project: Recipe Finder — Containerized a microservices application using Docker and deployed it with aws.
+Education: B.Tech in Computer Science, University of Toronto

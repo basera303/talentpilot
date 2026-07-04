@@ -1,0 +1,11 @@
+Layla Chatterjee
+layla.chatterjeefrontend-developer_8@example.com
++91 99202 22077
+linkedin.com/in/layla-chatterjee
+Experience: 4 years of experience as a Software Engineer
+Skills: tailwind, git
+Projects:
+Project: Portfolio Website Builder — Developed a REST API backend using Node.js and tailwind, handling authentication with JWT.
+Project: Netflix Clone — Developed a REST API backend using Node.js and tailwind, handling authentication with JWT.
+Project: Inventory Management System — Developed a REST API backend using Node.js and tailwind, handling authentication with JWT.
+Education: MCA, NIT Trichy

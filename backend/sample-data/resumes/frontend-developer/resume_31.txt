@@ -1,0 +1,12 @@
+Sophia Nair
+sophia.nairfrontend-developer_30@example.com
++91 96499 77520
+github.com/sophianair
+linkedin.com/in/sophia-nair
+Experience: 2 years of experience as a Software Engineer
+Skills: javascript, react
+Projects:
+Project: E-commerce Dashboard — Built a responsive web application using React, javascript and CSS with a component-driven architecture.
+Project: Weather Analytics Tool — Built a responsive web application using React, javascript and CSS with a component-driven architecture.
+Project: Recipe Finder — Built a responsive web application using React, javascript and CSS with a component-driven architecture.
+Education: B.Sc in Computer Science, Delhi University

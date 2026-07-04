@@ -1,0 +1,11 @@
+Rahul Chatterjee
+rahul.chatterjeebackend-developer_12@example.com
++91 82327 74355
+github.com/rahulchatterjee
+Experience: 4 years of experience as a Software Engineer
+Skills: node.js, redis, docker, git
+Projects:
+Project: Expense Tracker — Developed a REST API backend using Node.js and redis, handling authentication with JWT.
+Project: Expense Tracker — Developed a REST API backend using Node.js and redis, handling authentication with JWT.
+Project: Social Media Analyzer — Developed a REST API backend using Node.js and redis, handling authentication with JWT.
+Education: B.E. in Information Technology, University of Toronto

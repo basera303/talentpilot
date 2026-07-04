@@ -1,0 +1,11 @@
+Navya Ahmed
+navya.ahmedmachine-learning-engineer_20@example.com
++91 80407 76863
+github.com/navyaahmed
+linkedin.com/in/navya-ahmed
+Experience: 2 years of experience as a Software Engineer
+Skills: sql, machine learning, git
+Projects:
+Project: Expense Tracker — Trained a machine learning model using sql to predict outcomes from structured data.
+Project: E-commerce Dashboard — Trained a machine learning model using sql to predict outcomes from structured data.
+Education: MCA, Anna University

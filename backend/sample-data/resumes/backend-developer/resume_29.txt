@@ -1,0 +1,12 @@
+Ethan Smith
+ethan.smithbackend-developer_28@example.com
++91 86053 88045
+github.com/ethansmith
+linkedin.com/in/ethan-smith
+Experience: 0 years of experience as a Software Engineer
+Skills: redis, css, sql
+Projects:
+Project: Fitness Tracking App — Developed a REST API backend using Node.js and redis, handling authentication with JWT.
+Project: Weather Analytics Tool — Developed a REST API backend using Node.js and redis, handling authentication with JWT.
+Project: Netflix Clone — Developed a REST API backend using Node.js and redis, handling authentication with JWT.
+Education: MCA, UC Berkeley

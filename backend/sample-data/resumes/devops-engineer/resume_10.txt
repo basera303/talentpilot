@@ -1,0 +1,9 @@
+Diya Sharma
+diya.sharmadevops-engineer_9@example.com
++91 85613 77888
+Experience: 2 years of experience as a Software Engineer
+Skills: kubernetes, ci/cd, css, git
+Projects:
+Project: Job Board Platform — Developed a REST API backend using Node.js and kubernetes, handling authentication with JWT.
+Project: Fitness Tracking App — Developed a REST API backend using Node.js and kubernetes, handling authentication with JWT.
+Education: B.E. in Information Technology, UC Berkeley

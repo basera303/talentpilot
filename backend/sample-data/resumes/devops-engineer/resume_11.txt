@@ -1,0 +1,11 @@
+Sai Tanaka
+sai.tanakadevops-engineer_10@example.com
++91 85553 99470
+github.com/saitanaka
+linkedin.com/in/sai-tanaka
+Experience: 2 years of experience as a Software Engineer
+Skills: docker, ci/cd, html, sql
+Projects:
+Project: Portfolio Website Builder — Containerized a microservices application using Docker and deployed it with ci/cd.
+Project: E-commerce Dashboard — Containerized a microservices application using Docker and deployed it with ci/cd.
+Education: B.E. in Information Technology, Delhi University

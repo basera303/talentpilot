@@ -1,0 +1,9 @@
+Fatima Nair
+fatima.nairmachine-learning-engineer_26@example.com
++91 93631 29775
+linkedin.com/in/fatima-nair
+Experience: 4 years of experience as a Software Engineer
+Skills: python, machine learning, sql, html
+Projects:
+Project: Inventory Management System — Built a data pipeline in Python using machine learning to process and analyze large datasets.
+Education: B.Sc in Computer Science, IIT Madras

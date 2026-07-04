@@ -1,0 +1,10 @@
+David Lee
+david.leebackend-developer_2@example.com
++91 80308 68953
+github.com/davidlee
+linkedin.com/in/david-lee
+Experience: 2 years of experience as a Software Engineer
+Skills: node.js, mongodb, express, redis, git
+Projects:
+Project: Portfolio Website Builder — Developed a REST API backend using Node.js and mongodb, handling authentication with JWT.
+Education: B.E. in Information Technology, Anna University

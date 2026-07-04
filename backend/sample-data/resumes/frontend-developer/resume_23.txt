@@ -1,0 +1,11 @@
+Vivaan Khan
+vivaan.khanfrontend-developer_22@example.com
++91 82905 71375
+github.com/vivaankhan
+linkedin.com/in/vivaan-khan
+Experience: 2 years of experience as a Software Engineer
+Skills: node.js, react, javascript, tailwind, sql
+Projects:
+Project: Video Streaming Service — Developed a REST API backend using Node.js and react, handling authentication with JWT.
+Project: Weather Analytics Tool — Developed a REST API backend using Node.js and react, handling authentication with JWT.
+Education: B.Tech in Computer Science, Delhi University

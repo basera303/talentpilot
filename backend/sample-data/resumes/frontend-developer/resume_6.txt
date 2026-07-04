@@ -1,0 +1,11 @@
+Amit Lee
+amit.leefrontend-developer_5@example.com
++91 95413 27946
+github.com/amitlee
+linkedin.com/in/amit-lee
+Experience: 2 years of experience as a Software Engineer
+Skills: tailwind, node.js, javascript
+Projects:
+Project: Video Streaming Service — Developed a REST API backend using Node.js and tailwind, handling authentication with JWT.
+Project: Recipe Finder — Developed a REST API backend using Node.js and tailwind, handling authentication with JWT.
+Education: B.Sc in Computer Science, BITS Pilani

@@ -1,0 +1,10 @@
+Aditya Pillai
+aditya.pillaifrontend-developer_25@example.com
++91 85795 18918
+github.com/adityapillai
+linkedin.com/in/aditya-pillai
+Experience: 2 years of experience as a Software Engineer
+Skills: react, node.js, graphql
+Projects:
+Project: E-commerce Dashboard — Built a responsive web application using React, node.js and graphql with a component-driven architecture.
+Education: M.Tech in Computer Science, VIT Vellore

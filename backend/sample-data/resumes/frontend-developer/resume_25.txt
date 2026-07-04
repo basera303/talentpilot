@@ -1,0 +1,10 @@
+Ethan Sharma
+ethan.sharmafrontend-developer_24@example.com
++91 77954 89570
+github.com/ethansharma
+linkedin.com/in/ethan-sharma
+Experience: 2 years of experience as a Software Engineer
+Skills: react, tailwind, javascript
+Projects:
+Project: Recipe Finder — Built a responsive web application using React, tailwind and javascript with a component-driven architecture.
+Education: M.Tech in Computer Science, IIT Madras

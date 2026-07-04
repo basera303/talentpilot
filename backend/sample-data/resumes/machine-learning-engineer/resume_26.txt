@@ -1,0 +1,10 @@
+Kabir Kumar
+kabir.kumarmachine-learning-engineer_25@example.com
++91 77948 84625
+github.com/kabirkumar
+linkedin.com/in/kabir-kumar
+Experience: 2 years of experience as a Software Engineer
+Skills: sql, python, machine learning, tensorflow, html
+Projects:
+Project: Video Streaming Service — Built a data pipeline in Python using sql to process and analyze large datasets.
+Education: B.E. in Information Technology, University of Toronto

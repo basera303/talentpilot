@@ -1,0 +1,11 @@
+Mia Verma
+mia.vermamachine-learning-engineer_11@example.com
++91 86494 10470
+github.com/miaverma
+linkedin.com/in/mia-verma
+Experience: 4 years of experience as a Software Engineer
+Skills: python, sql, machine learning, graphql
+Projects:
+Project: Movie Recommendation Engine — Built a data pipeline in Python using sql to process and analyze large datasets.
+Project: Inventory Management System — Built a data pipeline in Python using sql to process and analyze large datasets.
+Education: B.Tech in Computer Science, Stanford University

@@ -1,0 +1,11 @@
+Kabir Chatterjee
+kabir.chatterjeefrontend-developer_16@example.com
++91 91740 69395
+github.com/kabirchatterjee
+linkedin.com/in/kabir-chatterjee
+Experience: 1 years of experience as a Software Engineer
+Skills: node.js, tailwind, react
+Projects:
+Project: Inventory Management System — Developed a REST API backend using Node.js and tailwind, handling authentication with JWT.
+Project: Task Management App — Developed a REST API backend using Node.js and tailwind, handling authentication with JWT.
+Education: B.Sc in Computer Science, IIT Madras

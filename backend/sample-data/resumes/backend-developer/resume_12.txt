@@ -1,0 +1,11 @@
+Omar Mehta
+omar.mehtabackend-developer_11@example.com
++91 76734 57396
+linkedin.com/in/omar-mehta
+Experience: 3 years of experience as a Software Engineer
+Skills: redis, sql
+Projects:
+Project: Task Management App — Developed a REST API backend using Node.js and redis, handling authentication with JWT.
+Project: E-commerce Dashboard — Developed a REST API backend using Node.js and redis, handling authentication with JWT.
+Project: Expense Tracker — Developed a REST API backend using Node.js and redis, handling authentication with JWT.
+Education: B.Sc in Computer Science, BITS Pilani

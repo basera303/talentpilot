@@ -1,0 +1,10 @@
+Yuki Patel
+yuki.patelmachine-learning-engineer_10@example.com
++91 74279 25251
+Experience: 3 years of experience as a Software Engineer
+Skills: tensorflow, machine learning, sql, python
+Projects:
+Project: Weather Analytics Tool — Trained a machine learning model using tensorflow to predict outcomes from structured data.
+Project: Inventory Management System — Trained a machine learning model using tensorflow to predict outcomes from structured data.
+Project: Job Board Platform — Trained a machine learning model using tensorflow to predict outcomes from structured data.
+Education: B.Tech in Computer Science, University of Toronto

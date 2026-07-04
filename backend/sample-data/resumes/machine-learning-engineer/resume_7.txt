@@ -1,0 +1,9 @@
+Sophia Tanaka
+sophia.tanakamachine-learning-engineer_6@example.com
++91 97757 94788
+linkedin.com/in/sophia-tanaka
+Experience: 1 years of experience as a Software Engineer
+Skills: tensorflow, sql, python, html, css
+Projects:
+Project: Netflix Clone — Built a data pipeline in Python using tensorflow to process and analyze large datasets.
+Education: B.Tech in Computer Science, Delhi University

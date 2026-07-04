@@ -1,0 +1,11 @@
+Chen Williams
+chen.williamsdevops-engineer_8@example.com
++91 80710 76313
+github.com/chenwilliams
+Experience: 5 years of experience as a Software Engineer
+Skills: docker, terraform, aws, html, git
+Projects:
+Project: Netflix Clone — Containerized a microservices application using Docker and deployed it with terraform.
+Project: Movie Recommendation Engine — Containerized a microservices application using Docker and deployed it with terraform.
+Project: Job Board Platform — Containerized a microservices application using Docker and deployed it with terraform.
+Education: B.E. in Information Technology, IIT Delhi

@@ -1,0 +1,9 @@
+James Johnson
+james.johnsonbackend-developer_14@example.com
++91 96476 47597
+linkedin.com/in/james-johnson
+Experience: 2 years of experience as a Software Engineer
+Skills: express
+Projects:
+Project: E-commerce Dashboard — Developed a REST API backend using Node.js and express, handling authentication with JWT.
+Education: B.E. in Information Technology, Delhi University

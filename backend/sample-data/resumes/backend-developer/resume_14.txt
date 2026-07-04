@@ -1,0 +1,11 @@
+Aditya Patel
+aditya.patelbackend-developer_13@example.com
++91 86770 36061
+github.com/adityapatel
+Experience: 3 years of experience as a Software Engineer
+Skills: mongodb, docker, express, html, sql
+Projects:
+Project: Movie Recommendation Engine — Containerized a microservices application using Docker and deployed it with mongodb.
+Project: Inventory Management System — Containerized a microservices application using Docker and deployed it with mongodb.
+Project: Expense Tracker — Containerized a microservices application using Docker and deployed it with mongodb.
+Education: B.Sc in Computer Science, IIT Madras

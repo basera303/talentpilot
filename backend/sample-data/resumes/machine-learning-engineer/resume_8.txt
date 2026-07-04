@@ -1,0 +1,10 @@
+Layla Shah
+layla.shahmachine-learning-engineer_7@example.com
++91 70702 30032
+github.com/laylashah
+linkedin.com/in/layla-shah
+Experience: 1 years of experience as a Software Engineer
+Skills: python
+Projects:
+Project: Fitness Tracking App — Built a data pipeline in Python using JavaScript to process and analyze large datasets.
+Education: B.Sc in Computer Science, IIT Bombay

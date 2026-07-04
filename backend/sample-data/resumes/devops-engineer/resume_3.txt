@@ -1,0 +1,10 @@
+Karan Menon
+karan.menondevops-engineer_2@example.com
++91 73834 59578
+github.com/karanmenon
+linkedin.com/in/karan-menon
+Experience: 4 years of experience as a Software Engineer
+Skills: docker, terraform, kubernetes, graphql, html
+Projects:
+Project: Fitness Tracking App — Containerized a microservices application using Docker and deployed it with terraform.
+Education: B.Sc in Computer Science, National University of Singapore

@@ -1,0 +1,12 @@
+Vivaan Singh
+vivaan.singhmachine-learning-engineer_3@example.com
++91 74004 60122
+github.com/vivaansingh
+linkedin.com/in/vivaan-singh
+Experience: 1 years of experience as a Software Engineer
+Skills: sql, tensorflow, git, css
+Projects:
+Project: Task Management App — Developed a REST API backend using Node.js and sql, handling authentication with JWT.
+Project: Recipe Finder — Developed a REST API backend using Node.js and sql, handling authentication with JWT.
+Project: Job Board Platform — Developed a REST API backend using Node.js and sql, handling authentication with JWT.
+Education: M.Tech in Computer Science, BITS Pilani

@@ -1,0 +1,12 @@
+Jun Williams
+jun.williamsdevops-engineer_5@example.com
++91 83758 28667
+github.com/junwilliams
+linkedin.com/in/jun-williams
+Experience: 3 years of experience as a Software Engineer
+Skills: terraform, kubernetes, docker, css, graphql
+Projects:
+Project: Inventory Management System — Containerized a microservices application using Docker and deployed it with terraform.
+Project: Fitness Tracking App — Containerized a microservices application using Docker and deployed it with terraform.
+Project: Fitness Tracking App — Containerized a microservices application using Docker and deployed it with terraform.
+Education: B.Sc in Computer Science, Anna University

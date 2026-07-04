@@ -1,0 +1,11 @@
+Diya Kumar
+diya.kumarbackend-developer_22@example.com
++91 98764 19907
+github.com/diyakumar
+Experience: 3 years of experience as a Software Engineer
+Skills: express, docker, css, git
+Projects:
+Project: Task Management App — Containerized a microservices application using Docker and deployed it with express.
+Project: E-commerce Dashboard — Containerized a microservices application using Docker and deployed it with express.
+Project: Task Management App — Containerized a microservices application using Docker and deployed it with express.
+Education: M.Tech in Computer Science, University of Toronto

@@ -1,0 +1,10 @@
+Nikhil Joshi
+nikhil.joshidevops-engineer_13@example.com
++91 73028 45058
+github.com/nikhiljoshi
+Experience: 3 years of experience as a Software Engineer
+Skills: aws, kubernetes, sql
+Projects:
+Project: Video Streaming Service — Deployed a scalable cloud application on AWS using kubernetes and S3 for storage.
+Project: Video Streaming Service — Deployed a scalable cloud application on AWS using kubernetes and S3 for storage.
+Education: MCA, University of Toronto

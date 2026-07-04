@@ -1,0 +1,9 @@
+Mia Iyer
+mia.iyerbackend-developer_20@example.com
++91 75600 72328
+github.com/miaiyer
+Experience: 1 years of experience as a Software Engineer
+Skills: mongodb, graphql, css
+Projects:
+Project: Weather Analytics Tool — Developed a REST API backend using Node.js and mongodb, handling authentication with JWT.
+Education: M.Tech in Computer Science, Anna University

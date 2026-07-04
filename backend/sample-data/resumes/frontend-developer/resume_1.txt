@@ -1,0 +1,9 @@
+Navya Kapoor
+navya.kapoorfrontend-developer_0@example.com
++91 89067 79667
+github.com/navyakapoor
+Experience: 2 years of experience as a Software Engineer
+Skills: tailwind, javascript, react
+Projects:
+Project: Recipe Finder — Built a responsive web application using React, tailwind and javascript with a component-driven architecture.
+Education: B.Tech in Computer Science, BITS Pilani

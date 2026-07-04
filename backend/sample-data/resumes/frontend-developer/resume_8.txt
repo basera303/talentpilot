@@ -1,0 +1,9 @@
+Rahul Singh
+rahul.singhfrontend-developer_7@example.com
++91 95058 55755
+linkedin.com/in/rahul-singh
+Experience: 6 years of experience as a Software Engineer
+Skills: node.js, javascript, tailwind, react, sql
+Projects:
+Project: Real-time Chat App — Developed a REST API backend using Node.js and javascript, handling authentication with JWT.
+Education: B.E. in Information Technology, Stanford University

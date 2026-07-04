@@ -1,0 +1,9 @@
+Kabir Rao
+kabir.raobackend-developer_3@example.com
++91 70645 14689
+linkedin.com/in/kabir-rao
+Experience: 2 years of experience as a Software Engineer
+Skills: redis, docker
+Projects:
+Project: Movie Recommendation Engine — Containerized a microservices application using Docker and deployed it with redis.
+Education: M.Tech in Computer Science, Delhi University

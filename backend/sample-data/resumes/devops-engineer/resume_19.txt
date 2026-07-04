@@ -1,0 +1,12 @@
+Ethan Williams
+ethan.williamsdevops-engineer_18@example.com
++91 89876 71367
+github.com/ethanwilliams
+linkedin.com/in/ethan-williams
+Experience: 7 years of experience as a Software Engineer
+Skills: kubernetes, terraform, docker, ci/cd, aws, sql, css
+Projects:
+Project: Portfolio Website Builder — Containerized a microservices application using Docker and deployed it with kubernetes.
+Project: Netflix Clone — Containerized a microservices application using Docker and deployed it with kubernetes.
+Project: Fitness Tracking App — Containerized a microservices application using Docker and deployed it with kubernetes.
+Education: B.Sc in Computer Science, NIT Trichy

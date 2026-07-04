@@ -1,0 +1,11 @@
+Rohan Sharma
+rohan.sharmabackend-developer_29@example.com
++91 94215 34286
+github.com/rohansharma
+linkedin.com/in/rohan-sharma
+Experience: 0 years of experience as a Software Engineer
+Skills: express, node.js, mongodb
+Projects:
+Project: Expense Tracker — Developed a REST API backend using Node.js and express, handling authentication with JWT.
+Project: Portfolio Website Builder — Developed a REST API backend using Node.js and express, handling authentication with JWT.
+Education: B.Tech in Computer Science, IIT Bombay

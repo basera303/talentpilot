@@ -1,0 +1,12 @@
+James Tanaka
+james.tanakadevops-engineer_4@example.com
++91 96612 91677
+github.com/jamestanaka
+linkedin.com/in/james-tanaka
+Experience: 1 years of experience as a Software Engineer
+Skills: terraform, aws, css
+Projects:
+Project: Task Management App — Deployed a scalable cloud application on AWS using terraform and S3 for storage.
+Project: Video Streaming Service — Deployed a scalable cloud application on AWS using terraform and S3 for storage.
+Project: Task Management App — Deployed a scalable cloud application on AWS using terraform and S3 for storage.
+Education: MCA, BITS Pilani

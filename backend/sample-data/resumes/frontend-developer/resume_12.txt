@@ -1,0 +1,10 @@
+Ira Brown
+ira.brownfrontend-developer_11@example.com
++91 81690 62645
+github.com/irabrown
+linkedin.com/in/ira-brown
+Experience: 0 years of experience as a Software Engineer
+Skills: tailwind
+Projects:
+Project: Social Media Analyzer — Developed a REST API backend using Node.js and tailwind, handling authentication with JWT.
+Education: MCA, VIT Vellore

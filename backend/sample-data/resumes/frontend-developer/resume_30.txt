@@ -1,0 +1,11 @@
+Hiro Wang
+hiro.wangfrontend-developer_29@example.com
++91 85177 25242
+linkedin.com/in/hiro-wang
+Experience: 3 years of experience as a Software Engineer
+Skills: javascript, redis, css
+Projects:
+Project: Real-time Chat App — Developed a REST API backend using Node.js and javascript, handling authentication with JWT.
+Project: Recipe Finder — Developed a REST API backend using Node.js and javascript, handling authentication with JWT.
+Project: Video Streaming Service — Developed a REST API backend using Node.js and javascript, handling authentication with JWT.
+Education: M.Tech in Computer Science, UC Berkeley

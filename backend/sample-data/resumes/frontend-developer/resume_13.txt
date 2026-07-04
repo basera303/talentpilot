@@ -1,0 +1,10 @@
+Ava Kumar
+ava.kumarfrontend-developer_12@example.com
++91 87099 36034
+linkedin.com/in/ava-kumar
+Experience: 2 years of experience as a Software Engineer
+Skills: node.js, tailwind, html
+Projects:
+Project: Expense Tracker — Developed a REST API backend using Node.js and tailwind, handling authentication with JWT.
+Project: Blogging Platform — Developed a REST API backend using Node.js and tailwind, handling authentication with JWT.
+Education: M.Tech in Computer Science, BITS Pilani

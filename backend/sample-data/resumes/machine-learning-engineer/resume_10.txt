@@ -1,0 +1,11 @@
+Vivaan Reddy
+vivaan.reddymachine-learning-engineer_9@example.com
++91 77154 10096
+github.com/vivaanreddy
+Experience: 1 years of experience as a Software Engineer
+Skills: sql, python
+Projects:
+Project: Video Streaming Service — Built a data pipeline in Python using sql to process and analyze large datasets.
+Project: Social Media Analyzer — Built a data pipeline in Python using sql to process and analyze large datasets.
+Project: Recipe Finder — Built a data pipeline in Python using sql to process and analyze large datasets.
+Education: B.Tech in Computer Science, Delhi University
